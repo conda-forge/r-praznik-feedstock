@@ -3,7 +3,7 @@
 
 package:
   name: r-praznik
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d152de3ffb83b8e43b522a326ba521e31914f14fad93269b570aa544d19a8572
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
